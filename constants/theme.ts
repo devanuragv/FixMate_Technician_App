@@ -1,0 +1,23 @@
+// Same palette as the web dashboard (technician-dashboard.css)
+export const colors = {
+  bg: '#0b0b0f',
+  surface: '#111116',
+  surfaceAlt: '#16161d',
+  input: '#0d0d12',
+  border: '#282830',
+  borderStrong: '#3a3a43',
+  text: '#ffffff',
+  textMuted: '#8f929d',
+  primary: '#ff7100',
+  primaryLight: '#ff8a1f',
+  primarySoft: 'rgba(255,113,0,0.12)',
+  primaryBorder: 'rgba(255,113,0,0.28)',
+  success: '#22c55e',
+  successText: '#63e28b',
+  successSoft: 'rgba(34,197,94,0.10)',
+  warningText: '#ffd06b',
+  warningSoft: 'rgba(245,185,66,0.10)',
+  danger: '#ff6b6b',
+  dangerSoft: 'rgba(255,77,77,0.08)',
+  dangerBorder: 'rgba(255,77,77,0.22)',
+};

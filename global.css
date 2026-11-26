@@ -1,0 +1,4 @@
+/* Only needed if you use NativeWind (as in the customer app). */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
